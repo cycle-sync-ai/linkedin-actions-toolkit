@@ -1,0 +1,1632 @@
+{
+  "generatedAt": "2026-03-04T08:36:11.457Z",
+  "working_hours": {
+    "start_hour": 9,
+    "end_hour": 17,
+    "duration_minutes": 480
+  },
+  "actions": {
+    "send_email": {
+      "delay_config": {
+        "median_seconds": 349,
+        "sigma": 1,
+        "min_interval_minutes": 0.5,
+        "max_interval_minutes": 1440
+      },
+      "daily_limit": 50,
+      "weekly_limit": 300,
+      "target_mean_interval_minutes": 9.6,
+      "suggested_median_seconds": 349,
+      "count": 50,
+      "intervalsMinutes": [
+        8.245707744246044,
+        8.797509886016803,
+        4.987491671205643,
+        6.539800757088396,
+        3.694696018490411,
+        27.083352765937416,
+        6.2113434843554085,
+        0.5670369297448002,
+        24.25165236166333,
+        10.872254535511285,
+        4.247915841450832,
+        4.839644292291903,
+        5.208562064567777,
+        8.14701323098026,
+        6.689018171130962,
+        47.66926978868498,
+        1.933586123787903,
+        4.68356097196927,
+        17.971177565154672,
+        5.915888299556891,
+        5.839951354267488,
+        5.832254819225312,
+        1.4026119862383075,
+        2.968510565823363,
+        1.9094762621825592,
+        5.900693938561583,
+        3.0284274040396166,
+        0.6386014565734066,
+        1.868495009027575,
+        1.4269017676822668,
+        9.406060252406242,
+        2.3596726508868118,
+        1.9038231731788828,
+        3.1847598610599617,
+        1.0141270343104771,
+        1.9254877777371189,
+        15.922137420047996,
+        11.466196145515969,
+        1.7150299961583009,
+        8.754958666476332,
+        0.7357701264993289,
+        21.395523384274135,
+        13.262151371178454,
+        7.88711275240122,
+        24.480040391647048,
+        9.94313701976377,
+        6.712071853263064,
+        9.871574041186618,
+        0.5,
+        6.246234209166169
+      ],
+      "timestamps": [
+        {
+          "time": "09:08",
+          "minutesFromMidnight": 548.245707744246
+        },
+        {
+          "time": "09:17",
+          "minutesFromMidnight": 557.0432176302628
+        },
+        {
+          "time": "09:22",
+          "minutesFromMidnight": 562.0307093014684
+        },
+        {
+          "time": "09:29",
+          "minutesFromMidnight": 568.5705100585568
+        },
+        {
+          "time": "09:32",
+          "minutesFromMidnight": 572.2652060770472
+        },
+        {
+          "time": "09:59",
+          "minutesFromMidnight": 599.3485588429846
+        },
+        {
+          "time": "10:06",
+          "minutesFromMidnight": 605.5599023273401
+        },
+        {
+          "time": "10:06",
+          "minutesFromMidnight": 606.1269392570848
+        },
+        {
+          "time": "10:30",
+          "minutesFromMidnight": 630.3785916187481
+        },
+        {
+          "time": "10:41",
+          "minutesFromMidnight": 641.2508461542594
+        },
+        {
+          "time": "10:45",
+          "minutesFromMidnight": 645.4987619957102
+        },
+        {
+          "time": "10:50",
+          "minutesFromMidnight": 650.3384062880021
+        },
+        {
+          "time": "10:56",
+          "minutesFromMidnight": 655.5469683525699
+        },
+        {
+          "time": "11:04",
+          "minutesFromMidnight": 663.6939815835502
+        },
+        {
+          "time": "11:10",
+          "minutesFromMidnight": 670.3829997546812
+        },
+        {
+          "time": "11:58",
+          "minutesFromMidnight": 718.0522695433663
+        },
+        {
+          "time": "11:60",
+          "minutesFromMidnight": 719.9858556671542
+        },
+        {
+          "time": "12:05",
+          "minutesFromMidnight": 724.6694166391235
+        },
+        {
+          "time": "12:23",
+          "minutesFromMidnight": 742.6405942042782
+        },
+        {
+          "time": "12:29",
+          "minutesFromMidnight": 748.556482503835
+        },
+        {
+          "time": "12:34",
+          "minutesFromMidnight": 754.3964338581025
+        },
+        {
+          "time": "12:40",
+          "minutesFromMidnight": 760.2286886773278
+        },
+        {
+          "time": "12:42",
+          "minutesFromMidnight": 761.6313006635661
+        },
+        {
+          "time": "12:45",
+          "minutesFromMidnight": 764.5998112293895
+        },
+        {
+          "time": "12:47",
+          "minutesFromMidnight": 766.5092874915721
+        },
+        {
+          "time": "12:52",
+          "minutesFromMidnight": 772.4099814301337
+        },
+        {
+          "time": "12:55",
+          "minutesFromMidnight": 775.4384088341733
+        },
+        {
+          "time": "12:56",
+          "minutesFromMidnight": 776.0770102907467
+        },
+        {
+          "time": "12:58",
+          "minutesFromMidnight": 777.9455052997743
+        },
+        {
+          "time": "12:59",
+          "minutesFromMidnight": 779.3724070674565
+        },
+        {
+          "time": "13:09",
+          "minutesFromMidnight": 788.7784673198628
+        },
+        {
+          "time": "13:11",
+          "minutesFromMidnight": 791.1381399707496
+        },
+        {
+          "time": "13:13",
+          "minutesFromMidnight": 793.0419631439286
+        },
+        {
+          "time": "13:16",
+          "minutesFromMidnight": 796.2267230049886
+        },
+        {
+          "time": "13:17",
+          "minutesFromMidnight": 797.2408500392991
+        },
+        {
+          "time": "13:19",
+          "minutesFromMidnight": 799.1663378170362
+        },
+        {
+          "time": "13:35",
+          "minutesFromMidnight": 815.0884752370841
+        },
+        {
+          "time": "13:47",
+          "minutesFromMidnight": 826.5546713826001
+        },
+        {
+          "time": "13:48",
+          "minutesFromMidnight": 828.2697013787583
+        },
+        {
+          "time": "13:57",
+          "minutesFromMidnight": 837.0246600452347
+        },
+        {
+          "time": "13:58",
+          "minutesFromMidnight": 837.760430171734
+        },
+        {
+          "time": "14:19",
+          "minutesFromMidnight": 859.1559535560082
+        },
+        {
+          "time": "14:32",
+          "minutesFromMidnight": 872.4181049271866
+        },
+        {
+          "time": "14:40",
+          "minutesFromMidnight": 880.3052176795878
+        },
+        {
+          "time": "15:05",
+          "minutesFromMidnight": 904.7852580712349
+        },
+        {
+          "time": "15:15",
+          "minutesFromMidnight": 914.7283950909987
+        },
+        {
+          "time": "15:21",
+          "minutesFromMidnight": 921.4404669442617
+        },
+        {
+          "time": "15:31",
+          "minutesFromMidnight": 931.3120409854483
+        },
+        {
+          "time": "15:32",
+          "minutesFromMidnight": 931.8120409854483
+        },
+        {
+          "time": "15:38",
+          "minutesFromMidnight": 938.0582751946145
+        }
+      ],
+      "stats": {
+        "meanIntervalMin": 7.96,
+        "minIntervalMin": "0.50",
+        "maxIntervalMin": "47.67"
+      }
+    },
+    "send_linkedin_invitation": {
+      "delay_config": {
+        "median_seconds": 468,
+        "sigma": 1.2,
+        "min_interval_minutes": 1,
+        "max_interval_minutes": 720
+      },
+      "daily_limit": 30,
+      "weekly_limit": 150,
+      "target_mean_interval_minutes": 16,
+      "suggested_median_seconds": 467,
+      "count": 30,
+      "intervalsMinutes": [
+        9.431373169277629,
+        15.158983002193397,
+        5.888049587448181,
+        11.94338928479396,
+        9.640931810453042,
+        3.081565794283882,
+        29.317771979917286,
+        1,
+        2.1592428030834654,
+        5.911241117784297,
+        11.424246580155248,
+        1,
+        1.2338093962403027,
+        13.682336792947941,
+        1.0156005182458423,
+        9.229860486707613,
+        169.6632954086868,
+        16.796167447630015,
+        21.82429057251242,
+        3.5001519108598327,
+        6.808341030540353,
+        9.569389799800444,
+        9.138627466988378,
+        2.0467898654369363,
+        7.789099251772536,
+        19.23342040752524,
+        7.308632057342938,
+        8.938243069142175,
+        29.213084477825557,
+        1.0185829611092214
+      ],
+      "timestamps": [
+        {
+          "time": "09:09",
+          "minutesFromMidnight": 549.4313731692777
+        },
+        {
+          "time": "09:25",
+          "minutesFromMidnight": 564.5903561714711
+        },
+        {
+          "time": "09:30",
+          "minutesFromMidnight": 570.4784057589193
+        },
+        {
+          "time": "09:42",
+          "minutesFromMidnight": 582.4217950437132
+        },
+        {
+          "time": "09:52",
+          "minutesFromMidnight": 592.0627268541663
+        },
+        {
+          "time": "09:55",
+          "minutesFromMidnight": 595.1442926484501
+        },
+        {
+          "time": "10:24",
+          "minutesFromMidnight": 624.4620646283674
+        },
+        {
+          "time": "10:25",
+          "minutesFromMidnight": 625.4620646283674
+        },
+        {
+          "time": "10:28",
+          "minutesFromMidnight": 627.6213074314509
+        },
+        {
+          "time": "10:34",
+          "minutesFromMidnight": 633.5325485492351
+        },
+        {
+          "time": "10:45",
+          "minutesFromMidnight": 644.9567951293903
+        },
+        {
+          "time": "10:46",
+          "minutesFromMidnight": 645.9567951293903
+        },
+        {
+          "time": "10:47",
+          "minutesFromMidnight": 647.1906045256306
+        },
+        {
+          "time": "11:01",
+          "minutesFromMidnight": 660.8729413185786
+        },
+        {
+          "time": "11:02",
+          "minutesFromMidnight": 661.8885418368244
+        },
+        {
+          "time": "11:11",
+          "minutesFromMidnight": 671.118402323532
+        },
+        {
+          "time": "14:01",
+          "minutesFromMidnight": 840.7816977322188
+        },
+        {
+          "time": "14:18",
+          "minutesFromMidnight": 857.5778651798489
+        },
+        {
+          "time": "14:39",
+          "minutesFromMidnight": 879.4021557523613
+        },
+        {
+          "time": "14:43",
+          "minutesFromMidnight": 882.9023076632211
+        },
+        {
+          "time": "14:50",
+          "minutesFromMidnight": 889.7106486937614
+        },
+        {
+          "time": "14:59",
+          "minutesFromMidnight": 899.2800384935618
+        },
+        {
+          "time": "15:08",
+          "minutesFromMidnight": 908.4186659605502
+        },
+        {
+          "time": "15:10",
+          "minutesFromMidnight": 910.4654558259872
+        },
+        {
+          "time": "15:18",
+          "minutesFromMidnight": 918.2545550777597
+        },
+        {
+          "time": "15:37",
+          "minutesFromMidnight": 937.487975485285
+        },
+        {
+          "time": "15:45",
+          "minutesFromMidnight": 944.796607542628
+        },
+        {
+          "time": "15:54",
+          "minutesFromMidnight": 953.7348506117701
+        },
+        {
+          "time": "16:23",
+          "minutesFromMidnight": 982.9479350895956
+        },
+        {
+          "time": "16:24",
+          "minutesFromMidnight": 983.9665180507048
+        }
+      ],
+      "stats": {
+        "meanIntervalMin": 14.8,
+        "minIntervalMin": "1.00",
+        "maxIntervalMin": "169.66"
+      }
+    },
+    "send_linkedin_message": {
+      "delay_config": {
+        "median_seconds": 349,
+        "sigma": 1,
+        "min_interval_minutes": 0.5,
+        "max_interval_minutes": 1440
+      },
+      "daily_limit": 50,
+      "weekly_limit": 300,
+      "target_mean_interval_minutes": 9.6,
+      "suggested_median_seconds": 349,
+      "count": 50,
+      "intervalsMinutes": [
+        19.145175316230887,
+        0.6418417384770934,
+        4.57009477663067,
+        5.630674843072679,
+        11.707629404332502,
+        10.103696819319776,
+        45.90867660315542,
+        6.170947359980186,
+        1.9435802125135277,
+        24.148941675205368,
+        8.9684107799332,
+        5.052703546269677,
+        0.5468362299463183,
+        9.128610865672309,
+        13.399685801952096,
+        1.543331704210071,
+        4.391433592320964,
+        12.711544588558972,
+        3.5481434101393545,
+        7.621699040114338,
+        38.306500729161016,
+        1.3376935264525869,
+        10.965425364968166,
+        3.782215580276678,
+        0.970843167376669,
+        1.8562648574354947,
+        21.116603514268252,
+        4.696825705043386,
+        2.575672363542269,
+        36.4584934734939,
+        19.582661951314137,
+        8.146199050375111,
+        5.460157240467138,
+        4.9993783738460404,
+        2.013357924105256,
+        3.2321722099040153,
+        18.199355365599658,
+        12.965550137906886,
+        10.525534605686513,
+        5.028530619866861,
+        9.459393467255671,
+        5.606538637622203,
+        11.160430930109735,
+        2.949822267720655,
+        5.068394992349198,
+        3.144929761335959,
+        2.5302397240696957,
+        1.7591665437466473,
+        10.73218088370278,
+        2.069186960282615
+      ],
+      "timestamps": [
+        {
+          "time": "09:19",
+          "minutesFromMidnight": 559.1451753162308
+        },
+        {
+          "time": "09:20",
+          "minutesFromMidnight": 559.7870170547079
+        },
+        {
+          "time": "09:24",
+          "minutesFromMidnight": 564.3571118313386
+        },
+        {
+          "time": "09:30",
+          "minutesFromMidnight": 569.9877866744113
+        },
+        {
+          "time": "09:42",
+          "minutesFromMidnight": 581.6954160787437
+        },
+        {
+          "time": "09:52",
+          "minutesFromMidnight": 591.7991128980635
+        },
+        {
+          "time": "10:38",
+          "minutesFromMidnight": 637.7077895012189
+        },
+        {
+          "time": "10:44",
+          "minutesFromMidnight": 643.8787368611992
+        },
+        {
+          "time": "10:46",
+          "minutesFromMidnight": 645.8223170737127
+        },
+        {
+          "time": "11:10",
+          "minutesFromMidnight": 669.9712587489181
+        },
+        {
+          "time": "11:19",
+          "minutesFromMidnight": 678.9396695288513
+        },
+        {
+          "time": "11:24",
+          "minutesFromMidnight": 683.9923730751209
+        },
+        {
+          "time": "11:25",
+          "minutesFromMidnight": 684.5392093050672
+        },
+        {
+          "time": "11:34",
+          "minutesFromMidnight": 693.6678201707394
+        },
+        {
+          "time": "11:47",
+          "minutesFromMidnight": 707.0675059726915
+        },
+        {
+          "time": "11:49",
+          "minutesFromMidnight": 708.6108376769016
+        },
+        {
+          "time": "11:53",
+          "minutesFromMidnight": 713.0022712692225
+        },
+        {
+          "time": "12:06",
+          "minutesFromMidnight": 725.7138158577815
+        },
+        {
+          "time": "12:09",
+          "minutesFromMidnight": 729.2619592679208
+        },
+        {
+          "time": "12:17",
+          "minutesFromMidnight": 736.8836583080351
+        },
+        {
+          "time": "12:55",
+          "minutesFromMidnight": 775.1901590371962
+        },
+        {
+          "time": "12:57",
+          "minutesFromMidnight": 776.5278525636487
+        },
+        {
+          "time": "13:07",
+          "minutesFromMidnight": 787.4932779286169
+        },
+        {
+          "time": "13:11",
+          "minutesFromMidnight": 791.2754935088935
+        },
+        {
+          "time": "13:12",
+          "minutesFromMidnight": 792.2463366762702
+        },
+        {
+          "time": "13:14",
+          "minutesFromMidnight": 794.1026015337056
+        },
+        {
+          "time": "13:35",
+          "minutesFromMidnight": 815.2192050479739
+        },
+        {
+          "time": "13:40",
+          "minutesFromMidnight": 819.9160307530173
+        },
+        {
+          "time": "13:42",
+          "minutesFromMidnight": 822.4917031165595
+        },
+        {
+          "time": "14:19",
+          "minutesFromMidnight": 858.9501965900535
+        },
+        {
+          "time": "14:39",
+          "minutesFromMidnight": 878.5328585413675
+        },
+        {
+          "time": "14:47",
+          "minutesFromMidnight": 886.6790575917427
+        },
+        {
+          "time": "14:52",
+          "minutesFromMidnight": 892.1392148322097
+        },
+        {
+          "time": "14:57",
+          "minutesFromMidnight": 897.1385932060558
+        },
+        {
+          "time": "14:59",
+          "minutesFromMidnight": 899.151951130161
+        },
+        {
+          "time": "15:02",
+          "minutesFromMidnight": 902.384123340065
+        },
+        {
+          "time": "15:21",
+          "minutesFromMidnight": 920.5834787056647
+        },
+        {
+          "time": "15:34",
+          "minutesFromMidnight": 933.5490288435716
+        },
+        {
+          "time": "15:44",
+          "minutesFromMidnight": 944.0745634492581
+        },
+        {
+          "time": "15:49",
+          "minutesFromMidnight": 949.103094069125
+        },
+        {
+          "time": "15:59",
+          "minutesFromMidnight": 958.5624875363807
+        },
+        {
+          "time": "16:04",
+          "minutesFromMidnight": 964.1690261740029
+        },
+        {
+          "time": "16:15",
+          "minutesFromMidnight": 975.3294571041126
+        },
+        {
+          "time": "16:18",
+          "minutesFromMidnight": 978.2792793718332
+        },
+        {
+          "time": "16:23",
+          "minutesFromMidnight": 983.3476743641825
+        },
+        {
+          "time": "16:26",
+          "minutesFromMidnight": 986.4926041255185
+        },
+        {
+          "time": "16:29",
+          "minutesFromMidnight": 989.0228438495882
+        },
+        {
+          "time": "16:31",
+          "minutesFromMidnight": 990.7820103933349
+        },
+        {
+          "time": "16:42",
+          "minutesFromMidnight": 1001.5141912770376
+        },
+        {
+          "time": "16:44",
+          "minutesFromMidnight": 1003.5833782373203
+        }
+      ],
+      "stats": {
+        "meanIntervalMin": 9.27,
+        "minIntervalMin": "0.55",
+        "maxIntervalMin": "45.91"
+      }
+    },
+    "get_linkedin_profile": {
+      "delay_config": {
+        "median_seconds": 209,
+        "sigma": 0.8,
+        "min_interval_minutes": 0.5,
+        "max_interval_minutes": 360
+      },
+      "daily_limit": 100,
+      "weekly_limit": 500,
+      "target_mean_interval_minutes": 4.8,
+      "suggested_median_seconds": 209,
+      "count": 100,
+      "intervalsMinutes": [
+        2.8621222421023598,
+        1.6166067084457616,
+        1.126356451334196,
+        5.113160960338623,
+        3.6170540206519743,
+        3.1226665142116747,
+        2.7510602659838117,
+        1.9860876864359691,
+        1.627116301844688,
+        3.7207759145084416,
+        13.212429403784792,
+        2.4653586260597344,
+        1.1133933192998737,
+        1.2063214720635849,
+        13.499910382483023,
+        17.95376307983232,
+        3.2654545006772793,
+        0.5,
+        2.0252210877428514,
+        1.8631954635738077,
+        3.106929242968305,
+        20.519372554852215,
+        9.531324491192624,
+        1.607656735378625,
+        1.738309646872951,
+        1.8467009176019245,
+        1.3105681727188985,
+        3.2782659360363917,
+        0.9983292531575504,
+        0.857464293671881,
+        4.444681975405852,
+        4.477754630408814,
+        5.821570496633531,
+        1.6965259357926614,
+        4.789560418385215,
+        1.707488208675997,
+        3.9972129334491613,
+        5.142571907386602,
+        9.342707875309628,
+        1.3774256928535984,
+        4.397335085735913,
+        3.657493714306386,
+        3.768601014415509,
+        3.434510168044063,
+        1.9429603093330823,
+        3.1051196537876082,
+        6.194151463740294,
+        2.4045710104688314,
+        2.758652477108687,
+        2.5464578093393255,
+        1.5175420800382928,
+        3.3397059240752838,
+        2.071033814001169,
+        4.174616279516589,
+        3.3090450154209625,
+        7.572274415731045,
+        4.075492010205277,
+        15.013821377425446,
+        1.8671387489156257,
+        8.751853890989107,
+        2.665297036056087,
+        4.355371598879061,
+        3.628961010366473,
+        3.854781693708815,
+        2.490776810047436,
+        3.0473064557378873,
+        3.426622704625301,
+        3.1220027813464766,
+        1.9825733785166508,
+        3.835085455754917,
+        8.637457473569656,
+        1.3544172306128945,
+        1.7360523917282975,
+        0.7614135029115005,
+        7.836436779505726,
+        1.9861810720241708,
+        4.580000326477776,
+        0.7159548762044896,
+        8.493183969376801,
+        3.570675666489039,
+        3.561220171992119,
+        7.068271671905767,
+        6.0158511449104175,
+        2.980730374461024,
+        1.6656157390664166,
+        7.27087547181713,
+        1.5125693384376617,
+        12.033328189400981,
+        4.103118813696619,
+        1.6125429048100706,
+        8.92374985229779,
+        6.899513848267373,
+        3.8069509530624064,
+        4.8925244098970415,
+        9.828105326765593,
+        5.3029618597222745,
+        3.114125605452761,
+        2.451506884545636,
+        15.524585798280391,
+        2.540170311986154
+      ],
+      "timestamps": [
+        {
+          "time": "09:03",
+          "minutesFromMidnight": 542.8621222421024
+        },
+        {
+          "time": "09:04",
+          "minutesFromMidnight": 544.4787289505481
+        },
+        {
+          "time": "09:06",
+          "minutesFromMidnight": 545.6050854018823
+        },
+        {
+          "time": "09:11",
+          "minutesFromMidnight": 550.718246362221
+        },
+        {
+          "time": "09:14",
+          "minutesFromMidnight": 554.3353003828729
+        },
+        {
+          "time": "09:17",
+          "minutesFromMidnight": 557.4579668970846
+        },
+        {
+          "time": "09:20",
+          "minutesFromMidnight": 560.2090271630684
+        },
+        {
+          "time": "09:22",
+          "minutesFromMidnight": 562.1951148495044
+        },
+        {
+          "time": "09:24",
+          "minutesFromMidnight": 563.8222311513491
+        },
+        {
+          "time": "09:28",
+          "minutesFromMidnight": 567.5430070658575
+        },
+        {
+          "time": "09:41",
+          "minutesFromMidnight": 580.7554364696423
+        },
+        {
+          "time": "09:43",
+          "minutesFromMidnight": 583.220795095702
+        },
+        {
+          "time": "09:44",
+          "minutesFromMidnight": 584.3341884150019
+        },
+        {
+          "time": "09:46",
+          "minutesFromMidnight": 585.5405098870655
+        },
+        {
+          "time": "09:59",
+          "minutesFromMidnight": 599.0404202695485
+        },
+        {
+          "time": "10:17",
+          "minutesFromMidnight": 616.9941833493808
+        },
+        {
+          "time": "10:20",
+          "minutesFromMidnight": 620.2596378500581
+        },
+        {
+          "time": "10:21",
+          "minutesFromMidnight": 620.7596378500581
+        },
+        {
+          "time": "10:23",
+          "minutesFromMidnight": 622.7848589378009
+        },
+        {
+          "time": "10:25",
+          "minutesFromMidnight": 624.6480544013747
+        },
+        {
+          "time": "10:28",
+          "minutesFromMidnight": 627.7549836443429
+        },
+        {
+          "time": "10:48",
+          "minutesFromMidnight": 648.2743561991952
+        },
+        {
+          "time": "10:58",
+          "minutesFromMidnight": 657.8056806903878
+        },
+        {
+          "time": "10:59",
+          "minutesFromMidnight": 659.4133374257665
+        },
+        {
+          "time": "11:01",
+          "minutesFromMidnight": 661.1516470726394
+        },
+        {
+          "time": "11:03",
+          "minutesFromMidnight": 662.9983479902413
+        },
+        {
+          "time": "11:04",
+          "minutesFromMidnight": 664.3089161629603
+        },
+        {
+          "time": "11:08",
+          "minutesFromMidnight": 667.5871820989967
+        },
+        {
+          "time": "11:09",
+          "minutesFromMidnight": 668.5855113521542
+        },
+        {
+          "time": "11:09",
+          "minutesFromMidnight": 669.4429756458261
+        },
+        {
+          "time": "11:14",
+          "minutesFromMidnight": 673.8876576212319
+        },
+        {
+          "time": "11:18",
+          "minutesFromMidnight": 678.3654122516408
+        },
+        {
+          "time": "11:24",
+          "minutesFromMidnight": 684.1869827482743
+        },
+        {
+          "time": "11:26",
+          "minutesFromMidnight": 685.883508684067
+        },
+        {
+          "time": "11:31",
+          "minutesFromMidnight": 690.6730691024522
+        },
+        {
+          "time": "11:32",
+          "minutesFromMidnight": 692.3805573111282
+        },
+        {
+          "time": "11:36",
+          "minutesFromMidnight": 696.3777702445774
+        },
+        {
+          "time": "11:42",
+          "minutesFromMidnight": 701.520342151964
+        },
+        {
+          "time": "11:51",
+          "minutesFromMidnight": 710.8630500272736
+        },
+        {
+          "time": "11:52",
+          "minutesFromMidnight": 712.2404757201273
+        },
+        {
+          "time": "11:57",
+          "minutesFromMidnight": 716.6378108058632
+        },
+        {
+          "time": "12:00",
+          "minutesFromMidnight": 720.2953045201696
+        },
+        {
+          "time": "12:04",
+          "minutesFromMidnight": 724.063905534585
+        },
+        {
+          "time": "12:07",
+          "minutesFromMidnight": 727.4984157026291
+        },
+        {
+          "time": "12:09",
+          "minutesFromMidnight": 729.4413760119622
+        },
+        {
+          "time": "12:13",
+          "minutesFromMidnight": 732.5464956657498
+        },
+        {
+          "time": "12:19",
+          "minutesFromMidnight": 738.7406471294901
+        },
+        {
+          "time": "12:21",
+          "minutesFromMidnight": 741.145218139959
+        },
+        {
+          "time": "12:24",
+          "minutesFromMidnight": 743.9038706170677
+        },
+        {
+          "time": "12:26",
+          "minutesFromMidnight": 746.450328426407
+        },
+        {
+          "time": "12:28",
+          "minutesFromMidnight": 747.9678705064454
+        },
+        {
+          "time": "12:31",
+          "minutesFromMidnight": 751.3075764305206
+        },
+        {
+          "time": "12:33",
+          "minutesFromMidnight": 753.3786102445218
+        },
+        {
+          "time": "12:38",
+          "minutesFromMidnight": 757.5532265240385
+        },
+        {
+          "time": "12:41",
+          "minutesFromMidnight": 760.8622715394594
+        },
+        {
+          "time": "12:48",
+          "minutesFromMidnight": 768.4345459551904
+        },
+        {
+          "time": "12:53",
+          "minutesFromMidnight": 772.5100379653957
+        },
+        {
+          "time": "13:08",
+          "minutesFromMidnight": 787.5238593428211
+        },
+        {
+          "time": "13:09",
+          "minutesFromMidnight": 789.3909980917367
+        },
+        {
+          "time": "13:18",
+          "minutesFromMidnight": 798.1428519827258
+        },
+        {
+          "time": "13:21",
+          "minutesFromMidnight": 800.8081490187819
+        },
+        {
+          "time": "13:25",
+          "minutesFromMidnight": 805.163520617661
+        },
+        {
+          "time": "13:29",
+          "minutesFromMidnight": 808.7924816280274
+        },
+        {
+          "time": "13:33",
+          "minutesFromMidnight": 812.6472633217362
+        },
+        {
+          "time": "13:35",
+          "minutesFromMidnight": 815.1380401317837
+        },
+        {
+          "time": "13:38",
+          "minutesFromMidnight": 818.1853465875215
+        },
+        {
+          "time": "13:42",
+          "minutesFromMidnight": 821.6119692921468
+        },
+        {
+          "time": "13:45",
+          "minutesFromMidnight": 824.7339720734933
+        },
+        {
+          "time": "13:47",
+          "minutesFromMidnight": 826.71654545201
+        },
+        {
+          "time": "13:51",
+          "minutesFromMidnight": 830.5516309077649
+        },
+        {
+          "time": "13:59",
+          "minutesFromMidnight": 839.1890883813345
+        },
+        {
+          "time": "14:01",
+          "minutesFromMidnight": 840.5435056119474
+        },
+        {
+          "time": "14:02",
+          "minutesFromMidnight": 842.2795580036757
+        },
+        {
+          "time": "14:03",
+          "minutesFromMidnight": 843.0409715065872
+        },
+        {
+          "time": "14:11",
+          "minutesFromMidnight": 850.8774082860929
+        },
+        {
+          "time": "14:13",
+          "minutesFromMidnight": 852.863589358117
+        },
+        {
+          "time": "14:17",
+          "minutesFromMidnight": 857.4435896845948
+        },
+        {
+          "time": "14:18",
+          "minutesFromMidnight": 858.1595445607993
+        },
+        {
+          "time": "14:27",
+          "minutesFromMidnight": 866.6527285301761
+        },
+        {
+          "time": "14:30",
+          "minutesFromMidnight": 870.2234041966651
+        },
+        {
+          "time": "14:34",
+          "minutesFromMidnight": 873.7846243686572
+        },
+        {
+          "time": "14:41",
+          "minutesFromMidnight": 880.852896040563
+        },
+        {
+          "time": "14:47",
+          "minutesFromMidnight": 886.8687471854735
+        },
+        {
+          "time": "14:50",
+          "minutesFromMidnight": 889.8494775599345
+        },
+        {
+          "time": "14:52",
+          "minutesFromMidnight": 891.5150932990009
+        },
+        {
+          "time": "14:59",
+          "minutesFromMidnight": 898.785968770818
+        },
+        {
+          "time": "15:00",
+          "minutesFromMidnight": 900.2985381092557
+        },
+        {
+          "time": "15:12",
+          "minutesFromMidnight": 912.3318662986567
+        },
+        {
+          "time": "15:16",
+          "minutesFromMidnight": 916.4349851123533
+        },
+        {
+          "time": "15:18",
+          "minutesFromMidnight": 918.0475280171634
+        },
+        {
+          "time": "15:27",
+          "minutesFromMidnight": 926.9712778694611
+        },
+        {
+          "time": "15:34",
+          "minutesFromMidnight": 933.8707917177285
+        },
+        {
+          "time": "15:38",
+          "minutesFromMidnight": 937.6777426707908
+        },
+        {
+          "time": "15:43",
+          "minutesFromMidnight": 942.5702670806879
+        },
+        {
+          "time": "15:52",
+          "minutesFromMidnight": 952.3983724074535
+        },
+        {
+          "time": "15:58",
+          "minutesFromMidnight": 957.7013342671758
+        },
+        {
+          "time": "16:01",
+          "minutesFromMidnight": 960.8154598726285
+        },
+        {
+          "time": "16:03",
+          "minutesFromMidnight": 963.2669667571741
+        },
+        {
+          "time": "16:19",
+          "minutesFromMidnight": 978.7915525554546
+        },
+        {
+          "time": "16:21",
+          "minutesFromMidnight": 981.3317228674407
+        }
+      ],
+      "stats": {
+        "meanIntervalMin": 4.41,
+        "minIntervalMin": "0.50",
+        "maxIntervalMin": "20.52"
+      }
+    },
+    "search_linkedin_profiles": {
+      "delay_config": {
+        "median_seconds": 384,
+        "sigma": 0.9,
+        "min_interval_minutes": 0.5,
+        "max_interval_minutes": 480
+      },
+      "daily_limit": 50,
+      "weekly_limit": 200,
+      "target_mean_interval_minutes": 9.6,
+      "suggested_median_seconds": 384,
+      "count": 50,
+      "intervalsMinutes": [
+        8.153350121167678,
+        6.680039487940761,
+        3.2845302866457007,
+        9.80144652188134,
+        1.847641227935265,
+        4.405336475039004,
+        45.96682766184003,
+        6.5145837570060925,
+        3.9530638001538754,
+        8.568695196061151,
+        1.6198175706090958,
+        23.19435838266783,
+        4.631568914308597,
+        10.533876135179415,
+        2.3185231542229374,
+        8.590301613385893,
+        8.645096196978868,
+        2.6377332011483356,
+        3.88611927659683,
+        8.321370570207076,
+        6.723367700889552,
+        3.8990289133505485,
+        22.09382276579949,
+        3.651221931237318,
+        5.434196789669382,
+        4.2111089360357505,
+        2.626713639736134,
+        4.634283018022978,
+        1.3181301236969827,
+        2.3463694858627084,
+        18.65722261817437,
+        3.311455807599655,
+        11.314084941817896,
+        13.90032690654706,
+        0.8870221336486659,
+        1.236396511364039,
+        8.503924199327926,
+        1.5912674840882153,
+        1.277689140824968,
+        7.791491018414792,
+        4.807043104988717,
+        5.64250722478783,
+        13.126385930820025,
+        12.939316547947792,
+        1.9617284714043517,
+        2.851982879760906,
+        2.640682427350129,
+        5.468401370668841,
+        3.1677491028384974,
+        41.0897845673653
+      ],
+      "timestamps": [
+        {
+          "time": "09:08",
+          "minutesFromMidnight": 548.1533501211677
+        },
+        {
+          "time": "09:15",
+          "minutesFromMidnight": 554.8333896091085
+        },
+        {
+          "time": "09:18",
+          "minutesFromMidnight": 558.1179198957542
+        },
+        {
+          "time": "09:28",
+          "minutesFromMidnight": 567.9193664176355
+        },
+        {
+          "time": "09:30",
+          "minutesFromMidnight": 569.7670076455707
+        },
+        {
+          "time": "09:34",
+          "minutesFromMidnight": 574.1723441206098
+        },
+        {
+          "time": "10:20",
+          "minutesFromMidnight": 620.1391717824498
+        },
+        {
+          "time": "10:27",
+          "minutesFromMidnight": 626.6537555394559
+        },
+        {
+          "time": "10:31",
+          "minutesFromMidnight": 630.6068193396098
+        },
+        {
+          "time": "10:39",
+          "minutesFromMidnight": 639.175514535671
+        },
+        {
+          "time": "10:41",
+          "minutesFromMidnight": 640.7953321062802
+        },
+        {
+          "time": "11:04",
+          "minutesFromMidnight": 663.989690488948
+        },
+        {
+          "time": "11:09",
+          "minutesFromMidnight": 668.6212594032565
+        },
+        {
+          "time": "11:19",
+          "minutesFromMidnight": 679.155135538436
+        },
+        {
+          "time": "11:21",
+          "minutesFromMidnight": 681.4736586926589
+        },
+        {
+          "time": "11:30",
+          "minutesFromMidnight": 690.0639603060448
+        },
+        {
+          "time": "11:39",
+          "minutesFromMidnight": 698.7090565030237
+        },
+        {
+          "time": "11:41",
+          "minutesFromMidnight": 701.346789704172
+        },
+        {
+          "time": "11:45",
+          "minutesFromMidnight": 705.2329089807688
+        },
+        {
+          "time": "11:54",
+          "minutesFromMidnight": 713.5542795509758
+        },
+        {
+          "time": "12:00",
+          "minutesFromMidnight": 720.2776472518653
+        },
+        {
+          "time": "12:04",
+          "minutesFromMidnight": 724.1766761652159
+        },
+        {
+          "time": "12:26",
+          "minutesFromMidnight": 746.2704989310154
+        },
+        {
+          "time": "12:30",
+          "minutesFromMidnight": 749.9217208622526
+        },
+        {
+          "time": "12:35",
+          "minutesFromMidnight": 755.355917651922
+        },
+        {
+          "time": "12:40",
+          "minutesFromMidnight": 759.5670265879578
+        },
+        {
+          "time": "12:42",
+          "minutesFromMidnight": 762.193740227694
+        },
+        {
+          "time": "12:47",
+          "minutesFromMidnight": 766.828023245717
+        },
+        {
+          "time": "12:48",
+          "minutesFromMidnight": 768.1461533694139
+        },
+        {
+          "time": "12:50",
+          "minutesFromMidnight": 770.4925228552767
+        },
+        {
+          "time": "13:09",
+          "minutesFromMidnight": 789.149745473451
+        },
+        {
+          "time": "13:12",
+          "minutesFromMidnight": 792.4612012810506
+        },
+        {
+          "time": "13:24",
+          "minutesFromMidnight": 803.7752862228685
+        },
+        {
+          "time": "13:38",
+          "minutesFromMidnight": 817.6756131294156
+        },
+        {
+          "time": "13:39",
+          "minutesFromMidnight": 818.5626352630643
+        },
+        {
+          "time": "13:40",
+          "minutesFromMidnight": 819.7990317744284
+        },
+        {
+          "time": "13:48",
+          "minutesFromMidnight": 828.3029559737563
+        },
+        {
+          "time": "13:50",
+          "minutesFromMidnight": 829.8942234578445
+        },
+        {
+          "time": "13:51",
+          "minutesFromMidnight": 831.1719125986695
+        },
+        {
+          "time": "13:59",
+          "minutesFromMidnight": 838.9634036170843
+        },
+        {
+          "time": "14:04",
+          "minutesFromMidnight": 843.770446722073
+        },
+        {
+          "time": "14:09",
+          "minutesFromMidnight": 849.4129539468607
+        },
+        {
+          "time": "14:23",
+          "minutesFromMidnight": 862.5393398776807
+        },
+        {
+          "time": "14:35",
+          "minutesFromMidnight": 875.4786564256285
+        },
+        {
+          "time": "14:37",
+          "minutesFromMidnight": 877.4403848970329
+        },
+        {
+          "time": "14:40",
+          "minutesFromMidnight": 880.2923677767939
+        },
+        {
+          "time": "14:43",
+          "minutesFromMidnight": 882.933050204144
+        },
+        {
+          "time": "14:48",
+          "minutesFromMidnight": 888.4014515748129
+        },
+        {
+          "time": "14:52",
+          "minutesFromMidnight": 891.5692006776513
+        },
+        {
+          "time": "15:33",
+          "minutesFromMidnight": 932.6589852450167
+        }
+      ],
+      "stats": {
+        "meanIntervalMin": 7.85,
+        "minIntervalMin": "0.89",
+        "maxIntervalMin": "45.97"
+      }
+    },
+    "send_inmail": {
+      "delay_config": {
+        "median_seconds": 787,
+        "sigma": 1.1,
+        "min_interval_minutes": 1,
+        "max_interval_minutes": 720
+      },
+      "daily_limit": 20,
+      "weekly_limit": 100,
+      "target_mean_interval_minutes": 24,
+      "suggested_median_seconds": 786,
+      "count": 18,
+      "intervalsMinutes": [
+        124.97553922460283,
+        16.042298941493197,
+        12.12213403090172,
+        191.0207825943538,
+        6.582601109169264,
+        16.95844284935569,
+        1.346540347744355,
+        5.7562104660240605,
+        5.230188015457893,
+        5.566397367061383,
+        35.98581939757087,
+        19.788058385410135,
+        1,
+        5.727510465088828,
+        9.148428348584899,
+        2.971280205782068,
+        8.475937431661519,
+        9.866929171150954
+      ],
+      "timestamps": [
+        {
+          "time": "11:05",
+          "minutesFromMidnight": 664.9755392246028
+        },
+        {
+          "time": "11:21",
+          "minutesFromMidnight": 681.017838166096
+        },
+        {
+          "time": "11:33",
+          "minutesFromMidnight": 693.1399721969977
+        },
+        {
+          "time": "14:44",
+          "minutesFromMidnight": 884.1607547913516
+        },
+        {
+          "time": "14:51",
+          "minutesFromMidnight": 890.7433559005208
+        },
+        {
+          "time": "15:08",
+          "minutesFromMidnight": 907.7017987498765
+        },
+        {
+          "time": "15:09",
+          "minutesFromMidnight": 909.0483390976209
+        },
+        {
+          "time": "15:15",
+          "minutesFromMidnight": 914.804549563645
+        },
+        {
+          "time": "15:20",
+          "minutesFromMidnight": 920.0347375791029
+        },
+        {
+          "time": "15:26",
+          "minutesFromMidnight": 925.6011349461643
+        },
+        {
+          "time": "16:02",
+          "minutesFromMidnight": 961.5869543437351
+        },
+        {
+          "time": "16:21",
+          "minutesFromMidnight": 981.3750127291453
+        },
+        {
+          "time": "16:22",
+          "minutesFromMidnight": 982.3750127291453
+        },
+        {
+          "time": "16:28",
+          "minutesFromMidnight": 988.1025231942341
+        },
+        {
+          "time": "16:37",
+          "minutesFromMidnight": 997.2509515428189
+        },
+        {
+          "time": "16:40",
+          "minutesFromMidnight": 1000.222231748601
+        },
+        {
+          "time": "16:49",
+          "minutesFromMidnight": 1008.6981691802624
+        },
+        {
+          "time": "16:59",
+          "minutesFromMidnight": 1018.5650983514133
+        }
+      ],
+      "stats": {
+        "meanIntervalMin": 26.59,
+        "minIntervalMin": "1.00",
+        "maxIntervalMin": "191.02"
+      }
+    }
+  }
+}

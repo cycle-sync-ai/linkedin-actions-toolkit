@@ -1,0 +1,66 @@
+{
+  "working_hours": {
+    "start_hour": 9,
+    "end_hour": 17
+  },
+  "send_email": {
+    "delay_config": {
+      "median_seconds": 349,
+      "sigma": 1.0,
+      "min_interval_minutes": 0.5,
+      "max_interval_minutes": 1440
+    },
+    "daily_limit": 50,
+    "weekly_limit": 300
+  },
+  "send_linkedin_invitation": {
+    "delay_config": {
+      "median_seconds": 468,
+      "sigma": 1.2,
+      "min_interval_minutes": 1,
+      "max_interval_minutes": 720
+    },
+    "daily_limit": 30,
+    "weekly_limit": 150
+  },
+  "send_linkedin_message": {
+    "delay_config": {
+      "median_seconds": 349,
+      "sigma": 1.0,
+      "min_interval_minutes": 0.5,
+      "max_interval_minutes": 1440
+    },
+    "daily_limit": 50,
+    "weekly_limit": 300
+  },
+  "get_linkedin_profile": {
+    "delay_config": {
+      "median_seconds": 209,
+      "sigma": 0.8,
+      "min_interval_minutes": 0.5,
+      "max_interval_minutes": 360
+    },
+    "daily_limit": 100,
+    "weekly_limit": 500
+  },
+  "search_linkedin_profiles": {
+    "delay_config": {
+      "median_seconds": 384,
+      "sigma": 0.9,
+      "min_interval_minutes": 0.5,
+      "max_interval_minutes": 480
+    },
+    "daily_limit": 50,
+    "weekly_limit": 200
+  },
+  "send_inmail": {
+    "delay_config": {
+      "median_seconds": 787,
+      "sigma": 1.1,
+      "min_interval_minutes": 1,
+      "max_interval_minutes": 720
+    },
+    "daily_limit": 20,
+    "weekly_limit": 100
+  }
+}

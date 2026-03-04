@@ -1,0 +1,9 @@
+{
+  "name": "delay-distribution-tools",
+  "private": true,
+  "description": "Generate and plot delay distributions (lognormal, power-law) and action rate limits over working hours",
+  "dependencies": {
+    "@stdlib/random-base-pareto-type1": "^0.2.2",
+    "@stdlib/stats-base-dists-lognormal": "^0.3.1"
+  }
+}
